@@ -10,7 +10,7 @@ Live bot page: https://battle.training/bots/pally-armor-1
 - Draft: 2 main battle tanks + 2 scouts.
 - Pathing: flow fields over the map passability derived from `rules.terrainSpeed` (buildings treated as closed).
 - Objective assignment, lead fire, friendly-fire line checks, artillery and missile handling, scouting drone logic.
-- Version 1 is the active controller. Version 2 (3x MBT draft, close-range engagements, hull facing while reloading, ammo refill at spawn) is kept in the repo but not uploaded yet.
+- Version 1 is the active controller on the ladder (100+ ranked sets played, rating ~1116 vs house-starter ~855).
 
 ## Disclosure
 
